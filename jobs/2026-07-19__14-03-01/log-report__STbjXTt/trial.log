@@ -1,4 +1,0 @@
-Building Docker image harbor-prebuilt:harbor-docker-egress-control-sidecar--b1e6760734a9e6f6 from /root/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar using /root/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar/Dockerfile at 2026-07-19 18:03:05.593166+00:00
-Skipping image OS validation for hb__56c69dbf6c2f92f871584980db690e09: docker inspect returned 1
-Collecting main service artifacts
-Trial log-report__STbjXTt failed: No reward file found at jobs/2026-07-19__14-03-01/log-report__STbjXTt/verifier/reward.txt or jobs/2026-07-19__14-03-01/log-report__STbjXTt/verifier/reward.json
